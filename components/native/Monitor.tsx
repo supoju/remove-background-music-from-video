@@ -39,6 +39,6 @@ export default function Monitor({t,url,video,result,levels,duration,onError}:{t:
  ctx.current??=new AudioContext();await ctx.current.resume();await v.play()}catch{onError()}}
  return <div className="monitor"><video src={url} playsInline preload="auto" ref={video} onPlaying={()=>{setPlaying(true);sync()}} onPause={()=>{setPlaying(false);stop()}} onSeeking={stop} onSeeked={sync} onWaiting={stop} onTimeUpdate={e=>{const v=e.currentTarget;setTime(v.currentTime);if(v.currentTime>=end)v.pause()}}/>
  <div className="transport"><button onClick={toggle}>{playing?t.pause:t.play}</button><input type="range" aria-label={t.position} min={start} max={end} step="0.01" value={time} onChange={e=>{setTime(+e.target.value);video.current!.currentTime=+e.target.value}}/><output>{stamp(time)} / {stamp(end)}</output></div>
- {audio&&<div className="listen" data-state="result"><Wave audio={mode===0&&result?mix([result.original],[100]):audio}/><div className="ss-cluster">{[t.original,t.adjusted,t.removed].map((title,i)=><button key={title} data-mix={["original","adjusted","removed"][i]} aria-pressed={mode===i} onClick={()=>setMode(i)}>{title}</button>)}</div></div>}
+ {audio&&<div className="listen" data-state="result"><Wave audio={mode===0&&result?mix([result.original,result.original,result.original],[100,0,0]):audio}/><div className="ss-cluster">{[t.original,t.adjusted,t.removed].map((title,i)=><button key={title} data-mix={["original","adjusted","removed"][i]} aria-pressed={mode===i} onClick={()=>setMode(i)}>{title}</button>)}</div></div>}
  </div>
 }
