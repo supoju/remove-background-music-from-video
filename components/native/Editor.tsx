@@ -1,0 +1,31 @@
+'use client'
+import {useEffect,useState,useRef} from 'react'
+import {ToolFrame} from '@/components/Layout'
+import type {UiStrings} from '@/lib/ui-strings'
+import {inspect,encode,mix} from './movie'
+import {separate,type Result} from './engine'
+import Monitor from './Monitor'
+function Waves(){return <svg className="waves" viewBox="0 0 1000 360" preserveAspectRatio="none" fill="none" stroke="currentColor" aria-hidden="true">{Array.from({length:24},(_,i)=>['','translate(1000 360) rotate(180)'].map(t=><path key={i+t} transform={t} d={`M0 ${65+i*8} C100 ${340-i*13} 113 ${-35+i*16} 238 180 S288 181 306 180`}/>))}</svg>}
+const defaults=[100,0,100]
+export function Editor({u}:{u:UiStrings}){
+ const [clip,setClip]=useState<{file:File,url:string,duration:number}>(),[result,setResult]=useState<Result>(),[levels,setLevels]=useState(defaults),[range,setRange]=useState(['0','30']),[drag,setDrag]=useState(false),[err,error]=useState(''),[job,update]=useState<{stage:string,pct:number}>(),[download,setDownload]=useState('')
+ const picker=useRef<HTMLInputElement>(null),video=useRef<HTMLVideoElement>(null),abort=useRef<AbortController|null>(null)
+ useEffect(()=>()=>{if(clip)URL.revokeObjectURL(clip.url)},[clip]);useEffect(()=>()=>{if(download)URL.revokeObjectURL(download)},[download])
+ async function choose(file?:File){if(!file||job)return
+ error('');update({stage:u.reading,pct:1});try{const duration=await inspect(file);setClip({file,url:URL.createObjectURL(file),duration});setRange(['0',String(Math.min(30,duration))]);setLevels(defaults);setResult(undefined);setDownload('')}catch(e){error(e instanceof Error&&e.message==='audio'?u.noAudio:u.badVideo)}finally{update(undefined)}}
+ const [start,end]=range.map(Number)
+ async function run(){if(!clip||job)return
+ if(!range.every(Boolean)||!(start>=0&&end>start&&end<=clip.duration+.001&&end-start<=60))return error(u.invalidRange)
+ error('');video.current?.pause();const controller=abort.current=new AbortController()
+ try{const next=await separate(clip.file,start,end,controller.signal,(name,pct)=>update({stage:u[name],pct}));setResult(next);setDownload('')}catch(e){if(!controller.signal.aborted)error(e instanceof Error&&e.message==='load'?u.loadError:u.processError)}finally{update(undefined);abort.current=null}}
+ async function save(){if(!result||!clip||job)return
+ error('');update({stage:u.encoding,pct:2});try{const blob=await encode(clip.file,mix(result.parts,levels),fraction=>update({stage:u.encoding,pct:Math.max(2,Math.round(fraction*100))}));setDownload(URL.createObjectURL(blob))}catch{error(u.exportError)}finally{update(undefined)}}
+ function adjust(next:number[]){setLevels(next);setDownload('')}
+ return <ToolFrame state={job?'working':err?'error':result?'result':'idle'} error={err?'media':undefined} id="editor" label={u.splitting} className="studio"><div data-capability="dialogue" data-operation="separate" data-tool="dialogue" className="ss-stack" data-state={job?'working':err?'error':result?'result':'idle'}>
+ <input hidden id="source-video" ref={picker} type="file" accept="video/mp4,.mp4" aria-label={u.chooseVideo} data-tool-input="video" onChange={e=>{choose(e.target.files?.[0]);e.target.value=''}}/>
+ {!clip?<><div className={'ss-dropzone stage'+(drag?' over':'')} onDragOver={e=>{e.preventDefault();setDrag(true)}} onDragLeave={()=>setDrag(false)} onDrop={e=>{e.preventDefault();setDrag(false);choose(e.dataTransfer.files[0])}} onClick={()=>picker.current?.click()}><Waves/><label htmlFor="source-video" role="button" tabIndex={0} onClick={e=>e.stopPropagation()} onKeyDown={e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();picker.current?.click()}}} className="ss-primary" aria-disabled={!!job}><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><path d="M12 16V3M5 10l7-7 7 7M3 15v6h18v-6"/></svg>{u.chooseVideo}</label><span>{u.dropMP4}</span></div><p className="text-small">{u.freeHint}</p></>:<><div className="ss-repel"><strong>{clip.file.name}</strong><button disabled={!!job} onClick={()=>picker.current?.click()}>{u.replaceVideo}</button></div>
+ <Monitor video={video} url={clip.url} duration={clip.duration} result={result} levels={levels} t={u} onError={()=>error(u.playFailure)}/>
+ {!job&&!result&&<><div className="ss-fields" data-columns="2">{[u.startTime,u.endTime].map((name,i)=>{function change(value:string){setRange(range.map((v,j)=>j===i?value:v))}return <div key={name}><label className="ss-field">{name}<input type="number" step="any" min="0" max={clip.duration} data-tool-input={i?'end':'start'} value={range[i]} onChange={e=>change(e.target.value)}/></label><button className="quiet" onClick={()=>change(String(video.current?.currentTime||0))}>{i?u.markEnd:u.markStart}</button></div>})}</div><button data-jtbd-action="separate" data-tool-run className="ss-primary" onClick={run}>{u.separateNow}</button></>}
+ {result&&<div className="ss-stack" data-tool-output="preview"><details><summary>{u.moreMix}</summary>{[u.dialogueLevel,u.musicLevel,u.effectsLevel].map((name,i)=><label className="level" key={name}>{name}<input type="range" min="0" max="100" data-tool-input={['speech','music','effects'][i]} value={levels[i]} onChange={e=>adjust(levels.map((v,j)=>i===j?Number(e.target.value):v))}/><output>{levels[i]}%</output></label>)}<div className="ss-cluster"><button onClick={()=>adjust(defaults)}>{u.suppress}</button><button onClick={()=>adjust([100,100,100])}>{u.restore}</button></div></details>{!job&&<>{download?<a href={download} download="dialogue.mp4" className="ss-primary">{u.downloadMP4}</a>:<button className="ss-primary" onClick={save}>{u.exportMP4}</button>}<button className="quiet" onClick={()=>setResult(undefined)}>{u.changeRange}</button></>}</div>}</>}
+ {job&&<div className="ss-stack"><strong>{job.stage} {job.pct}%</strong><progress aria-label={job.stage} max={100} value={job.pct} role="progressbar" aria-valuenow={job.pct}/>{abort.current&&<button onClick={()=>abort.current?.abort()}>{u.cancelJob}</button>}</div>}{err&&<p role="alert">{err}</p>}</div></ToolFrame>
+}

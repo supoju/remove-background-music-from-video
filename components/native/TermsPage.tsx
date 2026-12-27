@@ -1,0 +1,13 @@
+import type {NativeRouteProps} from './registry'
+import {SiteHeader,SiteFooter} from '../site/SiteChrome'
+import {Section,inline,Faq,Plans,PlanCard} from '../Layout'
+import {uiStringsFor} from '@/lib/ui-strings'
+
+export default function TermsPage({config,content:p}:NativeRouteProps){
+const u=uiStringsFor(config.language)
+return <><SiteHeader config={config} path="/terms/"/><main id="main">
+<Section level={1} title={p.h1} lead={inline(p.heroText)}><nav className="policy-index">{p.sections.map(s=><a key={s.id} href={"#"+s.id}>{s.title}</a>)}</nav></Section>
+{p.sections.map((s,i)=><Section key={s.id} id={s.id} title={s.title} lead={inline(s.body)} band={i%3===0}>
+
+</Section>)}
+</main><SiteFooter config={config}/></>}
