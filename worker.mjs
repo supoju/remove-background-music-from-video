@@ -207,11 +207,6 @@ export default {
     if (canonical) return Response.redirect(canonical, 308);
     const kit=await handleShipsiteAuth(request,env) || await handleShipsiteRelay(request,env); if(kit)return kit;
     if(new URL(request.url).pathname.startsWith('/api/'))return api(request,env);
-    if (new URL(request.url).pathname === '/models/mrx.int8.onnx') {
-      const asset = await fetch('https://huggingface.co/audiojs/mrx/resolve/dedc823a0bea2ed085d19e8b7f32589d35169ee8/mrx.int8.onnx', {redirect:'follow', cf:{cacheEverything:true,cacheTtlByStatus:{'200-299':86400,'400-599':0}}});
-      if (!asset.ok) return new Response(null,{status:503});
-      return new Response(asset.body,{headers:{'Content-Type':'application/octet-stream','Cache-Control':'public,max-age=604800','X-Content-Type-Options':'nosniff'}});
-    }
     const response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);

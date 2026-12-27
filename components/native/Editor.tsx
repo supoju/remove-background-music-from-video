@@ -19,7 +19,7 @@ export function Editor({u}:{u:UiStrings}){
  error('');video.current?.pause();const controller=abort.current=new AbortController()
  try{const next=await separate(clip.file,start,end,controller.signal,(name,pct)=>update({stage:u[name],pct}));setResult(next);setDownload('')}catch(e){if(!controller.signal.aborted)error(e instanceof Error&&e.message==='load'?u.loadError:u.processError)}finally{update(undefined);abort.current=null}}
  async function save(){if(!result||!clip||job)return
- error('');update({stage:u.encoding,pct:2});try{const blob=await encode(clip.file,mix(result.parts,levels),fraction=>update({stage:u.encoding,pct:Math.max(2,Math.round(fraction*100))}));setDownload(URL.createObjectURL(blob))}catch{error(u.exportError)}finally{update(undefined)}}
+ error('');update({stage:u.encoding,pct:2});try{const blob=await encode(clip.file,mix(result.parts,levels),fraction=>update({stage:u.encoding,pct:Math.max(2,Math.round(fraction*100))}));const url=URL.createObjectURL(blob);setDownload(url);const link=document.createElement('a');link.href=url;link.download='dialogue.mp4';link.click()}catch{error(u.exportError)}finally{update(undefined)}}
  function adjust(next:number[]){setLevels(next);setDownload('')}
  return <ToolFrame state={job?'working':err?'error':result?'result':'idle'} error={err?'media':undefined} id="editor" label={u.splitting} className="studio"><div data-capability="dialogue" data-operation="separate" data-tool="dialogue" className="ss-stack" data-state={job?'working':err?'error':result?'result':'idle'}>
  <input hidden id="source-video" ref={picker} type="file" accept="video/mp4,.mp4" aria-label={u.chooseVideo} data-tool-input="video" onChange={e=>{choose(e.target.files?.[0]);e.target.value=''}}/>

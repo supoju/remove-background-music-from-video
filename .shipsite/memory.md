@@ -21,4 +21,5 @@ _(none yet)_
 _(none yet)_
 
 ## Lessons
+- 2026-12-27 · QA dialogue/clip supplies playable video; keep verified MRX parts in static build output. — why: The two-second clip reached export after replacing the runtime model proxy with same-origin static assets. (from run_73423502-dc5)
 - 2026-12-27 · 手机页头要在长站名与账户操作相撞前收起导航，保留标志和账户。 — why: 首页绘制时390像素宽度出现页头溢出。 (from run_66bcb7b2-824-design)
