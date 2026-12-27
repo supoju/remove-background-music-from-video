@@ -1,0 +1,28 @@
+{
+  "title": "Refund Request | Remove Background Music From Video",
+  "description": "Use these examples to report a duplicate payment or a paid export that stayed unavailable after checkout.",
+  "h1": "Request a refund",
+  "heroText": "Send your request through the [support form](/contact/). Use the example closest to your situation and replace the details with what happened to you.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "duplicate",
+      "title": "Two charges for one order",
+      "body": "Check whether both payments have posted or one still says pending. Example: “Two payments have posted for one Project order, so please refund the duplicate.”"
+    },
+    {
+      "id": "missing",
+      "title": "Paid export still unavailable",
+      "body": "“I bought Creator, but the tool still says my 25-minute interview is too long. Please check my purchase and refund it if you can’t provide the export.”"
+    },
+    {
+      "id": "renewal",
+      "title": "Upcoming payment",
+      "body": "If the charge hasn’t happened yet, follow the [subscription cancellation instructions](/refunds/) instead."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage"
+  }
+}

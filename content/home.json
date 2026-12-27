@@ -1,0 +1,188 @@
+{
+  "title": "Remove Background Music From Video Free | Keep Dialogue",
+  "description": "Remove background music from video in your browser. Preview the same line before and after, then export a free MP4 with the original picture and no watermark.",
+  "h1": "Remove Background Music From Video",
+  "heroText": "Remove background music from video while keeping the speaker’s voice. Your browser separates dialogue, music and effects on your device, so your footage stays with you. See [how your files are handled](/privacy/).",
+  "ctas": [
+    {
+      "label": "Remove music from my video",
+      "href": "/#tool",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "tool",
+      "title": "Choose a video",
+      "body": "Use an MP4 with H.264 video and AAC audio. Export up to 60 seconds at a time without a watermark or sign-in, with 5 free minutes per month on this browser."
+    },
+    {
+      "id": "workflow",
+      "title": "Compare one difficult line",
+      "body": "Start where the music competes with a word you need to hear. A quiet introduction tells you little about how the rest of the recording will sound.",
+      "steps": [
+        {
+          "title": "Pick a complete thought",
+          "body": "Begin just before the speaker takes a breath and end after the next pause. Include a little music on its own so you can recognize the instrument that gets in the way when the voice comes in."
+        },
+        {
+          "title": "Listen to the original audio",
+          "body": "Write down what you hear on the first pass, leaving blanks for uncertain words. Look away from captions and faces. It’s easy to fill in a familiar phrase from the picture alone."
+        },
+        {
+          "title": "Play the preview",
+          "body": "Compare the same passage with the music reduced. Match the loudness of the speaker by ear rather than the loudness of the whole scene. Otherwise the version with the stronger beat can sound clearer simply because it’s louder."
+        },
+        {
+          "title": "Find a natural balance",
+          "body": "Leave the dialogue steady and bring a little music back if the voice sounds thin. Then judge the effects separately. Keep enough of the room around the speaker that the breaks between sentences still sound like part of the same recording."
+        }
+      ]
+    },
+    {
+      "id": "toast",
+      "title": "A wedding toast",
+      "body": "Imagine the DJ starts a chorus just as the best man says a surname. Here’s how to decide which version to send the couple.",
+      "steps": [
+        {
+          "title": "Before: locate the overlap",
+          "body": "Suppose you hear “Please welcome the…” followed by a drum hit and cheering. Listen for the start of the name under the drum and the last syllable under the crowd. They may need different treatment."
+        },
+        {
+          "title": "After: check the name",
+          "body": "If the first syllable comes through but the end disappears, listen with more of the applause present. Some of the voice may have landed with the crowd. Keep the fuller version if that makes the ending easier to understand."
+        },
+        {
+          "title": "Test it on a fresh listener",
+          "body": "Ask someone who doesn’t know the couple to repeat the name without seeing the invitation. If they still have to guess, check whether another guest recorded the toast from closer to the microphone."
+        }
+      ]
+    },
+    {
+      "id": "scenes",
+      "title": "Sounds worth keeping",
+      "body": "Which sounds belong in the finished cut depends on what the viewer needs to follow. Use a visible action as a guide.",
+      "items": [
+        {
+          "title": "Cooking demonstrations",
+          "body": "A sizzle can tell the viewer when the pan is hot. Listen across the cut from the presenter to the stove and keep the change in sound that explains the next instruction."
+        },
+        {
+          "title": "Game commentary",
+          "body": "Check a moment when the player reacts to an alert. If the alert disappears along with the score, the reaction may seem to come out of nowhere."
+        },
+        {
+          "title": "Interviews",
+          "body": "Listen to the person farther from the microphone. A short “yes” from the guest can change the meaning of a question even when the host’s voice sounds perfectly clear."
+        },
+        {
+          "title": "Dance instruction",
+          "body": "Try counting along with the teacher after the backing track drops. Footfalls on the floor can carry the timing through a turn when the teacher stops counting aloud."
+        }
+      ]
+    },
+    {
+      "id": "limitations",
+      "title": "Where separation struggles",
+      "body": "A finished soundtrack contains sounds mixed together. The tool estimates which parts belong together rather than retrieving the separate recordings an editor originally used.",
+      "items": [
+        {
+          "title": "Singing behind speech",
+          "body": "Song lyrics can stay audible because a singer and a speaker share many vocal sounds. Listen for a second voice trailing the ends of words when the melody falls away."
+        },
+        {
+          "title": "Distorted recordings",
+          "body": "If a loud concert overloaded the microphone, the harsh buzz may already be part of the recorded voice. Reducing the band won’t restore the missing detail."
+        },
+        {
+          "title": "Long echoes",
+          "body": "In a large hall, each word can ring out over the next. Listen for a watery tail or an abrupt silence where the echo used to fade gradually."
+        },
+        {
+          "title": "Other voices",
+          "body": "Two people talking at once can both count as dialogue. For a panel discussion, ask the recording engineer for the individual microphone recordings if you need one speaker alone."
+        }
+      ]
+    },
+    {
+      "id": "playback",
+      "title": "Check the saved video",
+      "body": "The export pairs your adjusted mix with the original picture in a new MP4. Open the downloaded file in the player your audience will use before handing it over.",
+      "steps": [
+        {
+          "title": "Check sync at both ends",
+          "body": "Watch for lips opening on a sharp “p” near the start and another clear movement near the end. If the speaker is off camera, try a door closing or hands meeting in a clap. Compare any delay with the source recording."
+        },
+        {
+          "title": "Listen on a small speaker",
+          "body": "A mix that works in headphones can lose quiet consonants on a phone. Play it at normal conversation volume from arm’s length. Pay particular attention to numbers such as fifteen and fifty if the clip gives directions or prices."
+        },
+        {
+          "title": "Check the cut points",
+          "body": "Play the opening and closing seconds without skipping ahead. A clipped breath can make the start feel rushed, while a laugh cut short can change the tone of the final line. Leave room for these sounds when placing the clip in a longer edit."
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "title": "File and export questions",
+      "body": "Keep the original file handy. If you refresh the page, you’ll need to choose it again."
+    },
+    {
+      "id": "return",
+      "title": "Which line needs work?",
+      "body": "Start with the words you want your audience to catch."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Should I use this if I have the editing project?",
+      "answer": "If the music is still on its own audio track, turn that track off in your editor. You can also lower it just under the narration and leave it at full volume between scenes. Separation is most useful when all you have is the finished video."
+    },
+    {
+      "question": "Why won’t my MP4 open?",
+      "answer": "The file extension alone doesn’t tell you how the picture and sound were encoded. Check the media information in your player against the format listed above. If the encoding differs, export a compatible copy from your editor. Renaming the file won’t convert it. If there’s no audio track, go back to the recording that contains sound."
+    },
+    {
+      "question": "What if processing stops on my phone?",
+      "answer": "Close other tabs and try a shorter passage to reduce memory use. For a long recording, try a computer with more available memory. If the same point fails again, send the browser name, device, video duration and error message through the [support form](/contact/). Leave private footage out of the message."
+    },
+    {
+      "question": "Can I save an entire interview?",
+      "answer": "Yes, within the length and balance limits of your plan. For an eight-minute interview, for example, a one-time purchase can cover the complete recording. Paying buys more export time, not better separation. Check [plans for longer videos](/pricing/) and the [cancellation and refund policy](/refunds/) before buying."
+    },
+    {
+      "question": "Can I publish the result with a new soundtrack?",
+      "answer": "Use an editor to add music you have permission to use. Changing the soundtrack doesn’t grant rights to the footage or guarantee a platform will accept the post. Check the permissions for the recording and review the [terms of use](/terms/) before sharing it."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Remove Background Music From Video",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Web browser",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Should I use this if I have the editing project?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "If the music is still on its own audio track, turn that track off in your editor."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Terms of Use | Remove Background Music From Video",
+  "description": "Read the terms for editing recordings, checking your finished mix and purchasing a plan.",
+  "h1": "Terms of use",
+  "heroText": "Remove Background Music From Video is an independent site run by its owner. These terms apply when you edit a clip or buy a plan.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "permission",
+      "title": "Permission to publish",
+      "body": "Only edit recordings you have permission to use. An export without a watermark doesn’t give you rights to publish someone else’s footage, voice or music."
+    },
+    {
+      "id": "review",
+      "title": "Check the finished mix",
+      "body": "Singing can sound like speech, so some vocals may remain in the audio track. [Compare the passage with the original](/) before you share it, especially if you need to hear every word accurately."
+    },
+    {
+      "id": "purchases",
+      "title": "Paid plans",
+      "body": "The [pricing page](/pricing/) lists the export limits and billing period for each plan. Read the [cancellation and refund policy](/refunds/) before buying."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Cancellations and Refunds | Remove Background Music From Video",
+  "description": "Check which plans renew, how to request cancellation and what happens if the site cannot deliver a paid feature.",
+  "h1": "Cancellations and refunds",
+  "heroText": "Cancellation stops future renewals. A refund concerns a payment you’ve already made. If you want both, ask for both in your message.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "renewals",
+      "title": "Which plans renew?",
+      "body": "Project is a one-time purchase. Creator and Pro renew monthly or yearly according to the [billing period you chose](/pricing/)."
+    },
+    {
+      "id": "cancel",
+      "title": "Stop the next renewal",
+      "body": "[Contact support](/contact/) before the next billing date and ask the owner to cancel your subscription. Keep the cancellation confirmation with your receipt."
+    },
+    {
+      "id": "delivery",
+      "title": "Undelivered purchases",
+      "body": "If the site can’t deliver what you paid for, you’ll receive a refund. See [how to describe a missing purchase](/refund/) so the owner can check your order."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage"
+  }
+}

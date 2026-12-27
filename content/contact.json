@@ -1,0 +1,33 @@
+{
+  "title": "Contact Support | Remove Background Music From Video",
+  "description": "Send the owner a question about an MP4 export, a feature request, a billing issue or a request to delete your data.",
+  "h1": "Contact support",
+  "heroText": "Use this form to write to the site owner. Leave a reply address you check regularly. There’s no fixed response time.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "results",
+      "title": "Unexpected audio or video",
+      "body": "Describe the input clip, what you expected and what you heard or saw at the affected timestamp. Keep private footage on your device; support can’t recover a lost local file."
+    },
+    {
+      "id": "features",
+      "title": "Missing feature",
+      "body": "Tell us what you’re trying to finish and which step you can’t complete with the current tool."
+    },
+    {
+      "id": "billing",
+      "title": "Billing questions",
+      "body": "Include the plan, purchase date and receipt reference, never your card details. For a disputed charge, see [refund request examples](/refund/)."
+    },
+    {
+      "id": "data",
+      "title": "Privacy or deletion",
+      "body": "Identify the record by date and say what you want to know or have deleted. See [file privacy](/privacy/) for the difference between a recording and a support message."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "ContactPage"
+  }
+}
