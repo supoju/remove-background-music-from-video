@@ -27,6 +27,7 @@ export async function api(request,env){
  if(p==='/api/_site/events'){
  if(!/^(page_view|task_start|task_complete|task_error|cta_click|price_view|paywall_shown|download|export|share|tool_start|tool_complete)$/.test(data.name))return json({error:'invalid_event'},400)
  const props=Object.fromEntries(Object.entries(data.props||{}).filter(([k,v])=>/^(site_version_id|probe|utm_source|utm_medium|utm_campaign|utm_content|tool|operation|capability|reason|error|retry|where|moment|tier|offer|variant|experiment|format|placement|product|duration_ms)$/.test(k)&&['string','number','boolean'].includes(typeof v)&&String(v).length<=150))
+ if(data.name==='page_view'&&data.props?.entrance===true)props.entrance=true
  if(request.headers.get('x-shipsite-probe')==='1'||request.headers.has('x-shipsite-qa-visit'))props.probe=1
  await env.DB.prepare('INSERT INTO shipsite_events(id,name,path,props,occurred_at,sid) VALUES (?,?,?,?,?,?)').bind('evt_'+id,data.name,path,JSON.stringify(props),now,'').run()
  return json({ok:true})
