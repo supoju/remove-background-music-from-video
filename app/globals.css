@@ -49,3 +49,6 @@
 .policy-index,form[data-shipsite-contact]{display:flex;flex-wrap:wrap;gap:16px;max-width:760px;margin:auto}.policy-index a{text-decoration:underline;padding-block:8px}form[data-shipsite-contact] label{width:100%;display:grid;gap:8px}form[data-shipsite-contact] :is(input,textarea){border:2px solid var(--line);border-radius:10px;background:white;padding:12px;min-width:0;width:100%}table{width:100%;text-align:left;font-variant-numeric:tabular-nums}th,td{padding:14px;border-bottom:1px solid var(--line)}
 main p{max-width:80ch}main details,main .ss-faq,main .ss-faq-item,main article.ss-plan{border:none;box-shadow:none}main details{padding-block:14px}main article.ss-plan{background:var(--surface)}
 label.ss-primary{cursor:pointer;display:inline-flex;align-items:center;justify-content:center}label.ss-primary:focus-visible{outline:3px solid var(--accent);outline-offset:5px}
+.ss-head:has(> h1) { --text-display: var(--step-5); }
+.ss-head > h1 { font-size: var(--text-display); }
+.ss-head > h1 + .ss-lead { text-wrap: balance; }

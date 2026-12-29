@@ -14,7 +14,7 @@
     {
       "id": "plans",
       "title": "Export plans",
-      "body": "Monthly · Yearly",
+      "body": "Monthly · Yearly — Save 33% on Creator and Pro compared with regular monthly rates.",
       "items": [
         {
           "title": "Free",
@@ -30,7 +30,7 @@
         },
         {
           "title": "Creator",
-          "body": "$6.67/month · Save 33% · Billed $79.99 yearly. Keep each episode together. 120 minutes per month, up to 30 minutes per MP4. Save one mix locally."
+          "body": "$6.67/month · Billed $79.99 yearly. Keep each episode together. 120 minutes per month, up to 30 minutes per MP4. Save one mix locally."
         },
         {
           "title": "Pro",
@@ -38,7 +38,7 @@
         },
         {
           "title": "Pro",
-          "body": "$16.67/month · Save 33% · Billed $199.99 yearly. Deliver whole events. 600 minutes per month, up to 60 minutes per MP4. Save five mixes locally and process up to five videos in sequence."
+          "body": "$16.67/month · Billed $199.99 yearly. Deliver whole events. 600 minutes per month, up to 60 minutes per MP4. Save five mixes locally and process up to five videos in sequence."
         }
       ]
     },
