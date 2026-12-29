@@ -6,7 +6,7 @@ import {uiStringsFor} from '@/lib/ui-strings'
 export default function PricingPage({config,content:p}:NativeRouteProps){
 const u=uiStringsFor(config.language)
 return <><SiteHeader config={config} path="/pricing/"/><main id="main">
-<Section level={1} title={p.h1} lead={inline(p.heroText)}><strong>{u.pausedSales}</strong></Section>
+<Section className="text-display" level={1} title={p.h1} lead={inline(p.heroText)}><strong>{u.pausedSales}</strong></Section>
 {p.sections.map((s,i)=><Section key={s.id} id={s.id} title={s.title} lead={inline(s.body)} band={i===0}>
 {s.items?.length?<Plans>{s.items.filter((x,j,all)=>all.findIndex(y=>y.title===x.title)===j).map((x,j)=><PlanCard key={j} name={x.title} price="" features={s.items!.filter(y=>y.title===x.title).map((y,i,offers)=>{
  const shared=offers.length>1?x.body.match(/\d+ minutes per month,.*$/)?.[0]:undefined

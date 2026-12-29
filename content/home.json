@@ -5,8 +5,8 @@
   "heroText": "Remove background music from video while keeping the speaker’s voice. Your browser separates dialogue, music and effects on your device, so your footage stays with you. See [how your files are handled](/privacy/).",
   "ctas": [
     {
-      "label": "Remove music from my video",
-      "href": "/#tool",
+      "label": "Choose video",
+      "href": "#editor",
       "primary": true
     }
   ],
