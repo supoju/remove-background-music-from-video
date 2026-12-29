@@ -203,6 +203,15 @@ export default {
   async fetch(request, env, ctx) {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
+    const requested = new URL(request.url);
+    if (env.SHIPSITE_ENVIRONMENT === "production" && requested.hostname.endsWith(".workers.dev") && env.NEXT_PUBLIC_SITE_URL &&
+        ["GET", "HEAD"].includes(request.method) && !requested.pathname.startsWith("/api/")) {
+      const target = new URL(env.NEXT_PUBLIC_SITE_URL);
+      if (target.protocol === "https:" && target.hostname !== requested.hostname) {
+        requested.host = target.host;
+        return Response.redirect(requested.href, 301);
+      }
+    }
     const canonical = publicHostRedirect(request, env);
     if (canonical) return Response.redirect(canonical, 308);
     const kit=await handleShipsiteAuth(request,env) || await handleShipsiteRelay(request,env); if(kit)return kit;

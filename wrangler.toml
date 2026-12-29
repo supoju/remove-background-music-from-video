@@ -62,7 +62,7 @@ binding = "CF_VERSION_METADATA"
 
 [env.production.vars]
 SHIPSITE_PROJECT_ID = "prj_e08987b9-563"
-NEXT_PUBLIC_SITE_URL = "https://prj-e08987b9-563-remove-backgrou.shipsite-preview.dev"
+NEXT_PUBLIC_SITE_URL = "https://removemusic.org"
 SHIPSITE_ENVIRONMENT = "production"
 [[env.preview.d1_databases]]
 binding = "DB"
