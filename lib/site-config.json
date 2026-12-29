@@ -897,8 +897,14 @@
       "payment_platform"
     ]
   },
+  "attribution": false,
   "analyticsTags": {
     "ga4": "G-6443YBLYDS",
-    "gtm": "GTM-NBWXR5R3"
+    "clarity": "100hkjf4zt1",
+    "gtm": "GTM-NBWXR5R3",
+    "plausible": {
+      "src": "https://plausible.shipsolo.io/js/script.js",
+      "domain": "removemusic.org"
+    }
   }
 }
