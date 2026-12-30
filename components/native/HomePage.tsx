@@ -5,10 +5,12 @@ import {uiStringsFor} from '@/lib/ui-strings'
 import {Editor} from './Editor'
 export default function HomePage({config,content:page}:NativeRouteProps){
  const u=uiStringsFor(config.language)
- return <><SiteHeader config={config} path="/"/><main id="main"><HeroTool title={page.h1} intro={page.heroText}><Editor u={u}/></HeroTool>
+ return <><SiteHeader config={config} path="/"/><main id="main" className="text-display"><HeroTool title={page.h1} intro={page.heroText}><Editor u={u}/></HeroTool>
  {page.sections.map((s,i)=>{
    if(s.id==='return') return null
-   const points=<>{s.steps&&<Points ordered items={s.steps.map(x=>({title:x.title,text:x.body}))}/>}{s.items&&<Points items={s.items.map(x=>({title:x.title,text:x.body}))}/>}</>
+   const points=!(s.steps?.length || s.items?.length) ? null : <div className="ss-scroll"><table><tbody>{(s.steps??s.items??[]).map((x,index)=>(
+    <tr key={x.title}><td><strong>{s.steps && `${index+1}. `}{x.title}</strong><br/>{inline(x.body)}</td></tr>
+   ))}</tbody></table></div>
    if(['toast','scenes','playback'].includes(s.id)) return null
    return <Section id={s.id} title={s.title} lead={s.body} band={i%2===1} key={s.id}>
      {points}
@@ -19,6 +21,6 @@ export default function HomePage({config,content:page}:NativeRouteProps){
        </details>)}
    </Section>
  })}
- <Section title={u.commonQuestions}>{page.faq?.map(q=><details key={q.question}><summary>{q.question}</summary><p>{inline(q.answer)}</p></details>)}<p className="text-small">Last updated: <time dateTime="2026-12-29" itemProp="dateModified">December 29, 2026</time></p></Section>
+ <Section title={u.commonQuestions}><div className="ss-scroll"><table><tbody>{page.faq?.map(q=><tr key={q.question}><td><details><summary>{q.question}</summary><p>{inline(q.answer)}</p></details></td></tr>)}</tbody></table></div><p className="text-small">Last updated: <time dateTime="2026-12-29" itemProp="dateModified">December 29, 2026</time></p></Section>
  <Closing id="return" title={page.sections.find(s=>s.id==='return')?.title} action={<a className="ss-primary" href={page.ctas[0].href}>{page.ctas[0].label}</a>}/></main><SiteFooter config={config}/></>
 }
