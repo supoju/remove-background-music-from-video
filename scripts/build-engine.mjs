@@ -13,10 +13,15 @@ const valid=b=>createHash('sha256').update(b).digest('hex')==='d876c92d224f5d8cd
 await mkdir('.cache',{recursive:true})
 const cache='.cache/mrx.onnx'
 let bytes=await readFile(cache).catch(()=>Buffer.alloc(0))
-for(const host of ['huggingface.co','hf-mirror.com']){
+// Reuse the deployed parts on cold builds, with the pinned upstream as fallback.
+for(const [host,paths] of [
+ ['removemusic.org',['/engine/mrx-0.bin','/engine/mrx-1.bin']],
+ ['huggingface.co',[path]],
+ ['hf-mirror.com',[path]],
+]){
  if(valid(bytes)) break
  try {
- bytes=execFileSync('curl',['-fsSL','--retry','1','--connect-timeout','6','--max-time','120','https://'+host+path],{maxBuffer:40000000})
+ bytes=Buffer.concat(paths.map(part=>execFileSync('curl',['-fsSL','--retry','1','--connect-timeout','12','--max-time','120','https://'+host+part],{maxBuffer:40000000})))
  if(valid(bytes)) await writeFile(cache,bytes)
  } catch {console.warn('Model unavailable from '+host)}
 }

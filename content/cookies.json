@@ -1,25 +1,23 @@
 {
-  "title": "Cookie Policy — Remove Background Music From Video",
-  "description": "Cookie Policy for Remove Background Music From Video: data practices, commitments, and how to reach the operator.",
-  "h1": "Cookie Policy",
-  "heroText": "This page states the cookie policy for Remove Background Music From Video. Practices change only after this page is updated.",
+  "title": "Cookie Policy | Remove Background Music From Video",
+  "description": "Learn how page views and clicks are counted without cookies and how browser privacy signals affect those counts.",
+  "h1": "Cookie policy",
+  "heroText": "This site uses no non-essential cookies. If it introduces analytics or advertising cookies, it will update this policy first and ask for consent before using them.",
   "ctas": [],
   "sections": [
     {
-      "id": "cookies",
-      "title": "Cookies",
-      "body": "This site uses no non-essential cookies, so no consent banner is required. If analytics or advertising cookies are ever introduced, this policy will be updated first and consent collected as described. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
+      "id": "activity",
+      "title": "Page views and clicks",
+      "body": "The site counts views and clicks in aggregate to see which pages help visitors. These counts use no cookies, device storage or visitor or session identifiers, so separate actions aren’t linked to each other or to you."
     },
     {
-      "id": "non-affiliation",
-      "title": "Non-Affiliation",
-      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
+      "id": "signals",
+      "title": "Browser privacy signals",
+      "body": "The site excludes visits from browsers that send Do Not Track or Global Privacy Control. For information about video processing and account records, see the [privacy policy](/privacy/)."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "Cookie Policy",
-    "dateModified": "2026-12-27"
+    "@type": "WebPage"
   }
 }

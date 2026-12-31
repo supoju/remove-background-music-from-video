@@ -1,25 +1,28 @@
 {
-  "title": "Refund Policy — Remove Background Music From Video",
-  "description": "Refund Policy for Remove Background Music From Video: data practices, commitments, and how to reach the operator.",
-  "h1": "Refund Policy",
-  "heroText": "This page states the refund policy for Remove Background Music From Video. Practices change only after this page is updated.",
+  "title": "Refund Policy | Remove Background Music From Video",
+  "description": "Check the 14-day rule for unused paid allowances and how to request a refund for a missing purchase or a feature that failed.",
+  "h1": "Refund policy",
+  "heroText": "You can request a full refund within 14 days of a charge if you haven’t used any of the paid allowance it covers.",
   "ctas": [],
   "sections": [
     {
-      "id": "refund",
-      "title": "Refund",
-      "body": "Payments are taken by a hosted payment provider; this site never sees or stores your card details. Prices and any tax that applies are shown at checkout. A subscription is billed in advance for the period you choose and renews until you cancel. You can cancel at any time from your account: no further charge is made, and what you paid for stays available until the end of the period already paid. Refunds: within 14 days of a charge, if you have not used the paid allowance that charge covers, ask through the site's contact options for a full refund. A period or allowance already used is not refunded, except where the law requires it. If a fault of ours keeps a paid feature from working, ask for a refund in proportion. Nothing here limits the rights you have under the consumer law of where you live."
+      "id": "used",
+      "title": "Used allowances",
+      "body": "Used periods or allowances are generally nonrefundable. Your rights under local consumer law still apply."
     },
     {
-      "id": "non-affiliation",
-      "title": "Non-Affiliation",
-      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
+      "id": "delivery",
+      "title": "Missing purchases and faults",
+      "body": "If the site can’t deliver your purchase, you’ll receive a refund. If a fault on the site prevents a paid feature from working, you can request a proportional refund."
+    },
+    {
+      "id": "request",
+      "title": "Request a refund",
+      "body": "[Contact support](/contact/) and describe what happened, for example, “My receipt shows Project, but the paid allowance never appeared.” To prevent another subscription charge, follow the [cancellation instructions](/refunds/)."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "Refund Policy",
-    "dateModified": "2026-12-27"
+    "@type": "WebPage"
   }
 }

@@ -1,24 +1,24 @@
 {
   "title": "Cancellations and Refunds | Remove Background Music From Video",
-  "description": "Check which plans renew, how to request cancellation and what happens if the site cannot deliver a paid feature.",
+  "description": "Check whether your plan renews, how to stop the next charge and what happens to your remaining access.",
   "h1": "Cancellations and refunds",
   "heroText": "Cancellation stops future renewals. A refund concerns a payment you’ve already made. If you want both, ask for both in your message.",
   "ctas": [],
   "sections": [
     {
-      "id": "renewals",
+      "id": "plans",
       "title": "Which plans renew?",
-      "body": "Project is a one-time purchase. Creator and Pro renew monthly or yearly according to the [billing period you chose](/pricing/)."
+      "body": "Project is a one-time purchase. Creator and Pro bill in advance and renew monthly or yearly according to the [billing period you chose](/pricing/)."
     },
     {
       "id": "cancel",
-      "title": "Stop the next renewal",
-      "body": "[Contact support](/contact/) before the next billing date and ask the owner to cancel your subscription. Keep the cancellation confirmation with your receipt."
+      "title": "Cancel before renewal",
+      "body": "Cancel from your account at any time, or [contact support](/contact/) before the next billing date for help. Keep the cancellation confirmation with your receipt."
     },
     {
-      "id": "delivery",
-      "title": "Undelivered purchases",
-      "body": "If the site can’t deliver what you paid for, you’ll receive a refund. See [how to describe a missing purchase](/refund/) so the owner can check your order."
+      "id": "access",
+      "title": "After cancellation",
+      "body": "Your paid access continues until the end of the period you paid for. To check whether a past charge qualifies for repayment, read the [refund policy](/refund/)."
     }
   ],
   "schema": {

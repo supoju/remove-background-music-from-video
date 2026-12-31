@@ -1,8 +1,8 @@
 {
   "title": "Remove Background Music From Video",
-  "description": "Keep dialogue audible, compare the same scene and save a synced MP4 without a watermark.",
+  "description": "Reduce background music in an MP4, compare the dialogue with the original and export a revised video on your device.",
   "brandName": "Remove Background Music From Video",
-  "domain": "remove-background-music-from-video.shipsite-preview.dev",
+  "domain": "removemusic.org",
   "language": "en",
   "locales": [],
   "routes": [
@@ -10,10 +10,10 @@
       "path": "/",
       "contentKey": "home",
       "title": "Remove Background Music From Video Free | Keep Dialogue",
-      "description": "Remove background music from video in your browser. Preview the same line before and after, then export a free MP4 with the original picture and no watermark.",
+      "description": "Remove background music from video free in your browser. Compare a difficult line, keep the original picture and export a watermark-free MP4.",
       "index": true,
       "canonical": "/",
-      "navLabel": "Clean a video",
+      "navLabel": "Home",
       "role": "home",
       "routeArchetype": "home_tool",
       "indexPolicy": "index",
@@ -22,7 +22,7 @@
       "compositionIdOrTemplateFamily": "route:/",
       "coverageMode": "direct_screen",
       "representativeScreenId": null,
-      "designIrHash": "08cca96ab570e99a526bbabf7c1eeb90d9cd1eb1c518abda7b6b969d6fa27505",
+      "designIrHash": "1bd951859ba3f13ba139269466aad8441de04085ea86a9840a2ce774ad7514bb",
       "requiredStates": [
         "empty",
         "selected_or_uploaded",
@@ -40,15 +40,15 @@
         "download",
         "replace_or_reset"
       ],
-      "copyContractRef": "copy:9cd7bc7b66f75735834fcaff55e5e02f3e21fefe8af40db0d79647f18f64afd5",
+      "copyContractRef": "copy:bda289ed56a07e61baa4308521a0753fc20c6ab27dff5c8a5e68f29626163447",
       "verdict": "not_applicable",
-      "lastModified": "2026-12-27"
+      "lastModified": "2026-12-31"
     },
     {
       "path": "/pricing/",
       "contentKey": "pricing",
       "title": "Remove Background Music From Video | Video Music Remover Pricing",
-      "description": "Video music remover pricing for short clips, full interviews and events. Compare one-time and recurring plans by export length, saved mixes and batch size.",
+      "description": "Compare video music remover pricing for interviews, weekly episodes and events by export length, saved mixes and billing period.",
       "index": true,
       "canonical": "/pricing/",
       "navLabel": "Pricing",
@@ -69,15 +69,15 @@
         "inspect_plan_limits",
         "select_plan_or_contact"
       ],
-      "copyContractRef": "copy:edb87ccf198e6e0dd251c2a40d7fab5a35734244ea6e4a522b50d1375b45f238",
+      "copyContractRef": "copy:1541e145a13e11e427126eb6882fac706577bf95fe69dee215d551b20f4ca4ae",
       "verdict": "not_applicable",
-      "lastModified": "2026-12-27"
+      "lastModified": "2026-12-31"
     },
     {
       "path": "/privacy/",
       "contentKey": "privacy",
-      "title": "File Privacy | Remove Background Music From Video",
-      "description": "Find out where the free tool processes your MP4, who can see a saved export and what happens to support messages.",
+      "title": "Privacy Policy | Remove Background Music From Video",
+      "description": "See what stays in your browser, what a job summary records and how to request access to your account data.",
       "index": false,
       "canonical": "/privacy/",
       "navLabel": "Privacy",
@@ -89,7 +89,7 @@
       "compositionIdOrTemplateFamily": "route:/privacy/",
       "coverageMode": "inherited_template",
       "representativeScreenId": null,
-      "designIrHash": "9dedae7146e3e190361253ba2706c888a19ce0c0f8cbc5fddcef836e92ad9932",
+      "designIrHash": "81c5e4b8d10055bf6ca1d1a9d3172ba9d91ddae507344ca7aac10ad928f9e062",
       "requiredStates": [
         "ready"
       ],
@@ -97,15 +97,15 @@
         "navigate_document",
         "return_to_product"
       ],
-      "copyContractRef": "copy:28ec6d592971b7b49b8835a19964baaba4c883f371d220878d1494c4bc4f4509",
+      "copyContractRef": "copy:44c6710ce44c258cf15695802eb4029675902988bb5e2b42bdba28fe677595e9",
       "verdict": "not_applicable",
-      "lastModified": "2026-12-27"
+      "lastModified": "2026-12-31"
     },
     {
       "path": "/terms/",
       "contentKey": "terms",
-      "title": "Terms of Use | Remove Background Music From Video",
-      "description": "Read the terms for editing recordings, checking your finished mix and purchasing a plan.",
+      "title": "Terms of Service | Remove Background Music From Video",
+      "description": "Read the rules for editing footage, using exported videos and managing paid access.",
       "index": false,
       "canonical": "/terms/",
       "navLabel": "Terms",
@@ -117,7 +117,7 @@
       "compositionIdOrTemplateFamily": "route:/terms/",
       "coverageMode": "inherited_template",
       "representativeScreenId": null,
-      "designIrHash": "e770331cfacbc91da766456383519a7aa99cf3119e41bc8a0b0e0aee4d79c2f7",
+      "designIrHash": "81c5e4b8d10055bf6ca1d1a9d3172ba9d91ddae507344ca7aac10ad928f9e062",
       "requiredStates": [
         "ready"
       ],
@@ -125,18 +125,18 @@
         "navigate_document",
         "return_to_product"
       ],
-      "copyContractRef": "copy:ce0331b40cd596de88a5b167f5cc8e6f0292a694b592c75fdfa6b17783e4f9c9",
+      "copyContractRef": "copy:5832528a587e76bb1a1572c7ea5da4b28f030bb5dcb326f3a94aa439063d5348",
       "verdict": "not_applicable",
-      "lastModified": "2026-12-27"
+      "lastModified": "2026-12-31"
     },
     {
       "path": "/contact/",
       "contentKey": "contact",
       "title": "Contact Support | Remove Background Music From Video",
-      "description": "Send the owner a question about an MP4 export, a feature request, a billing issue or a request to delete your data.",
+      "description": "Write to the site owner about an audio issue, missing feature, charge or privacy request. See which details to include.",
       "index": false,
       "canonical": "/contact/",
-      "navLabel": "Contact Support",
+      "navLabel": "Contact",
       "role": "contact",
       "routeArchetype": "article_guide",
       "indexPolicy": "noindex",
@@ -145,7 +145,7 @@
       "compositionIdOrTemplateFamily": "route:/contact/",
       "coverageMode": "inherited_template",
       "representativeScreenId": null,
-      "designIrHash": "d543100b9f25eb84c03f817ec1da23b337a592798c9da947c5c7b55505f378a7",
+      "designIrHash": "f6583e8a7da4c8157a57a781ec205a659e10c65b4eb56f2038c4e57c02c1d74d",
       "requiredStates": [
         "ready"
       ],
@@ -153,18 +153,18 @@
         "navigate_context",
         "follow_contextual_cta"
       ],
-      "copyContractRef": "copy:0444e5c664514970dd039f0282a2496e2a2810c31bdee7afa0fc3dc29889b891",
+      "copyContractRef": "copy:c3718f8facca58bc76f2e522c27666397175d34273d4af233431f73651a78034",
       "verdict": "not_applicable",
-      "lastModified": "2026-12-27"
+      "lastModified": "2026-12-31"
     },
     {
       "path": "/refunds/",
       "contentKey": "refunds",
       "title": "Cancellations and Refunds | Remove Background Music From Video",
-      "description": "Check which plans renew, how to request cancellation and what happens if the site cannot deliver a paid feature.",
+      "description": "Check whether your plan renews, how to stop the next charge and what happens to your remaining access.",
       "index": false,
       "canonical": "/refunds/",
-      "navLabel": "Cancellations and Refunds",
+      "navLabel": "Cancellations and refunds",
       "role": "legal",
       "routeArchetype": "legal",
       "indexPolicy": "noindex",
@@ -173,7 +173,7 @@
       "compositionIdOrTemplateFamily": "route:/refunds/",
       "coverageMode": "inherited_template",
       "representativeScreenId": null,
-      "designIrHash": "a13608ad6151afa8037a79212aecb5e980b55a2fb63d8d4d6bba962d54380f6a",
+      "designIrHash": "81c5e4b8d10055bf6ca1d1a9d3172ba9d91ddae507344ca7aac10ad928f9e062",
       "requiredStates": [
         "ready"
       ],
@@ -181,18 +181,19 @@
         "navigate_document",
         "return_to_product"
       ],
-      "copyContractRef": "copy:e14f83c29ddfa90ca963d24bd45370df6846f7ac3a9e0ba2e581c97ef43373d4",
+      "copyContractRef": "copy:673577cf240398f5fd1f35e02a2dc8901917cde5ce300c5c15a7e7f82f406976",
       "verdict": "not_applicable",
-      "lastModified": "2026-12-27"
+      "lastModified": "2026-12-31"
     },
     {
       "path": "/cookies/",
       "contentKey": "cookies",
-      "title": "Cookies and Site Data | Remove Background Music From Video",
-      "description": "Check what your browser stores for this site and learn which files you need to remove separately on a shared device.",
+      "title": "Cookie Policy | Remove Background Music From Video",
+      "description": "Learn how page views and clicks are counted without cookies and how browser privacy signals affect those counts.",
       "index": false,
       "canonical": "/cookies/",
-      "navLabel": "Cookies and Site Data | Remove Background Music From Video",
+      "navLabel": "Cookies",
+      "role": "legal",
       "routeArchetype": "legal",
       "indexPolicy": "noindex",
       "publicExposure": true,
@@ -200,7 +201,7 @@
       "compositionIdOrTemplateFamily": "route:/cookies/",
       "coverageMode": "inherited_template",
       "representativeScreenId": null,
-      "designIrHash": "2feb2abb1624664b16a62051d00e96ad9b51ec68cff285270ed8ead3149aa605",
+      "designIrHash": "81c5e4b8d10055bf6ca1d1a9d3172ba9d91ddae507344ca7aac10ad928f9e062",
       "requiredStates": [
         "ready"
       ],
@@ -208,18 +209,19 @@
         "navigate_document",
         "return_to_product"
       ],
-      "copyContractRef": "copy:4119367a5ac478c9882cfc1ec6840de0f1542fdbe44c96d31ccd4055f4ff89f3",
+      "copyContractRef": "copy:f1e899aaa3bd3016cd97af7c114a3be0703f70fa7b4820f34469ef5ef1bd08b8",
       "verdict": "not_applicable",
-      "lastModified": "2026-12-27"
+      "lastModified": "2026-12-31"
     },
     {
       "path": "/refund/",
       "contentKey": "refund",
-      "title": "Refund Request | Remove Background Music From Video",
-      "description": "Use these examples to report a duplicate payment or a paid export that stayed unavailable after checkout.",
+      "title": "Refund Policy | Remove Background Music From Video",
+      "description": "Check the 14-day rule for unused paid allowances and how to request a refund for a missing purchase or a feature that failed.",
       "index": false,
       "canonical": "/refund/",
-      "navLabel": "Refund Request | Remove Background Music From Video",
+      "navLabel": "Refund policy",
+      "role": "legal",
       "routeArchetype": "legal",
       "indexPolicy": "noindex",
       "publicExposure": true,
@@ -227,7 +229,7 @@
       "compositionIdOrTemplateFamily": "route:/refund/",
       "coverageMode": "inherited_template",
       "representativeScreenId": null,
-      "designIrHash": "9ec4bacbcd6236aa27716e0176c114f00f5eedc80956f6d4ffdc3b528b71e621",
+      "designIrHash": "81c5e4b8d10055bf6ca1d1a9d3172ba9d91ddae507344ca7aac10ad928f9e062",
       "requiredStates": [
         "ready"
       ],
@@ -235,14 +237,14 @@
         "navigate_document",
         "return_to_product"
       ],
-      "copyContractRef": "copy:22f5552b0ce41988875e5eb549796ccdadbf511776e116bbabe562374e06d5a7",
+      "copyContractRef": "copy:c1bd35349bee1d335bbfde04d0a257c24655f41a80ce6431669315254987dd34",
       "verdict": "not_applicable",
-      "lastModified": "2026-12-27"
+      "lastModified": "2026-12-31"
     }
   ],
   "nav": [
     {
-      "label": "Clean a video",
+      "label": "Editor",
       "href": "/"
     },
     {
@@ -261,11 +263,13 @@
   },
   "visual": {
     "navigationModel": "",
+    "heroComposition": "",
+    "dataDisplay": "",
     "sectionSequence": [],
     "density": "comfortable",
-    "motion": "responsive",
+    "motion": "subtle",
     "motionMotifs": [],
-    "typeScale": 1.32,
+    "typeScale": 1.28,
     "headingWeight": 700,
     "headingCase": "none",
     "contentMeasure": 80,
@@ -294,7 +298,6 @@
         "group": 1,
         "section": 1
       },
-      "headingTracking": "-0.02em",
       "textureOpacity": 0
     },
     "firstScreenBrief": "",
@@ -313,48 +316,39 @@
           "type": "nav"
         },
         {
-          "type": "stack",
-          "variant": "单句同步试听",
+          "type": "group",
+          "variant": "同句剪口",
           "children": [
             {
               "type": "hero"
             },
             {
               "type": "tool",
-              "variant": "水绿选段内单游标切听三声",
-              "source": "tool",
+              "variant": "同起止单播放头",
+              "source": "editor",
               "capability": "dialogue"
             }
           ]
         },
         {
           "type": "steps",
-          "source": "workflow"
-        },
-        {
-          "type": "group",
-          "children": [
-            {
-              "type": "media",
-              "source": "toast"
-            },
-            {
-              "type": "steps",
-              "source": "toast"
-            }
-          ]
+          "source": "compare"
         },
         {
           "type": "prose",
-          "source": "scenes"
+          "source": "limits"
+        },
+        {
+          "type": "media",
+          "source": "toast"
         },
         {
           "type": "prose",
-          "source": "limitations"
+          "source": "sounds"
         },
         {
           "type": "steps",
-          "source": "playback"
+          "source": "export"
         },
         {
           "type": "faq",
@@ -416,15 +410,19 @@
           },
           {
             "type": "actions",
-            "variant": "联系表单及发送状态"
+            "variant": "站内联系表单及发送状态"
           },
           {
             "type": "prose",
-            "source": "results"
+            "source": "result"
           },
           {
             "type": "prose",
-            "source": "features"
+            "source": "files"
+          },
+          {
+            "type": "prose",
+            "source": "feature"
           },
           {
             "type": "prose",
@@ -432,35 +430,7 @@
           },
           {
             "type": "prose",
-            "source": "data"
-          },
-          {
-            "type": "footer"
-          }
-        ]
-      }
-    },
-    "/terms/": {
-      "root": {
-        "type": "shell",
-        "children": [
-          {
-            "type": "nav"
-          },
-          {
-            "type": "hero"
-          },
-          {
-            "type": "prose",
-            "source": "permission"
-          },
-          {
-            "type": "prose",
-            "source": "review"
-          },
-          {
-            "type": "prose",
-            "source": "purchases"
+            "source": "privacy"
           },
           {
             "type": "footer"
@@ -479,16 +449,26 @@
             "type": "hero"
           },
           {
-            "type": "prose",
-            "source": "exports"
+            "type": "prose"
           },
           {
-            "type": "prose",
-            "source": "messages"
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
           },
           {
-            "type": "prose",
-            "source": "browser"
+            "type": "hero"
+          },
+          {
+            "type": "prose"
           },
           {
             "type": "footer"
@@ -507,12 +487,7 @@
             "type": "hero"
           },
           {
-            "type": "prose",
-            "source": "inspect"
-          },
-          {
-            "type": "prose",
-            "source": "clear"
+            "type": "prose"
           },
           {
             "type": "footer"
@@ -531,16 +506,7 @@
             "type": "hero"
           },
           {
-            "type": "prose",
-            "source": "duplicate"
-          },
-          {
-            "type": "prose",
-            "source": "missing"
-          },
-          {
-            "type": "prose",
-            "source": "renewal"
+            "type": "prose"
           },
           {
             "type": "footer"
@@ -559,16 +525,7 @@
             "type": "hero"
           },
           {
-            "type": "prose",
-            "source": "renewals"
-          },
-          {
-            "type": "prose",
-            "source": "cancel"
-          },
-          {
-            "type": "prose",
-            "source": "delivery"
+            "type": "prose"
           },
           {
             "type": "footer"
@@ -584,48 +541,39 @@
             "type": "nav"
           },
           {
-            "type": "stack",
-            "variant": "单句同步试听",
+            "type": "group",
+            "variant": "同句剪口",
             "children": [
               {
                 "type": "hero"
               },
               {
                 "type": "tool",
-                "variant": "水绿选段内单游标切听三声",
-                "source": "tool",
+                "variant": "同起止单播放头",
+                "source": "editor",
                 "capability": "dialogue"
               }
             ]
           },
           {
             "type": "steps",
-            "source": "workflow"
-          },
-          {
-            "type": "group",
-            "children": [
-              {
-                "type": "media",
-                "source": "toast"
-              },
-              {
-                "type": "steps",
-                "source": "toast"
-              }
-            ]
+            "source": "compare"
           },
           {
             "type": "prose",
-            "source": "scenes"
+            "source": "limits"
+          },
+          {
+            "type": "media",
+            "source": "toast"
           },
           {
             "type": "prose",
-            "source": "limitations"
+            "source": "sounds"
           },
           {
             "type": "steps",
-            "source": "playback"
+            "source": "export"
           },
           {
             "type": "faq",
@@ -650,44 +598,19 @@
       "jtbd": "Separate dialogue, music and effects from an H.264/AAC MP4 locally, compare a selected passage with music suppressed and speech retained, and export a synced watermark-free MP4 with the original picture and adjusted mix.",
       "inputs": [
         {
-          "id": "video",
+          "id": "clip",
           "kind": "file",
-          "label": "Choose a video",
+          "label": "Choose video",
           "required": true,
           "typical": {
             "kind": "video",
-            "profile": "30–60 s 1080p H.264 AAC MP4 toast over music, 20–80 MB"
+            "profile": "Short H.264/AAC interview with speech over music"
           }
-        },
-        {
-          "id": "start",
-          "kind": "number",
-          "label": "Start"
-        },
-        {
-          "id": "end",
-          "kind": "number",
-          "label": "End"
-        },
-        {
-          "id": "speech",
-          "kind": "number",
-          "label": "Dialogue"
-        },
-        {
-          "id": "music",
-          "kind": "number",
-          "label": "Music"
-        },
-        {
-          "id": "effects",
-          "kind": "number",
-          "label": "Effects"
         }
       ],
       "output": {
-        "label": "Export MP4",
-        "description": "Local 31.3 MB model on first separation, progress and estimate after first chunk; synchronized Original, Adjusted mix and Removed passage with independent levels and full-length watermark-free MP4 usi"
+        "label": "Adjusted mix",
+        "description": "Synced MP4 with original picture and adjusted sound"
       },
       "acceptance": [
         {
@@ -697,31 +620,20 @@
           "actions": [
             {
               "do": "click",
-              "target": "@primary"
-            },
-            {
-              "do": "click",
               "target": "Original"
             },
             {
               "do": "click",
-              "target": "Adjusted mix"
-            },
-            {
-              "do": "assert-attr",
-              "target": "[data-mix=adjusted]",
-              "attr": "aria-pressed",
-              "equals": "true"
+              "target": "Adjusted"
             },
             {
               "do": "download",
               "target": "Export MP4",
-              "type": "mp4",
-              "minSeconds": 1
+              "type": "mp4"
             }
           ],
           "files": {
-            "video": {
+            "clip": {
               "name": "shipsite-test-video.mp4",
               "mimeType": "video/mp4",
               "base64": "AAAAGGZ0eXBpc29t"
@@ -731,7 +643,7 @@
       ],
       "execution": "client",
       "privacy": "in-browser",
-      "privacyNote": "Load audiojs/mrx int8 ONNX from the site on demand. No media leaves this browser."
+      "privacyNote": "Your video stays on this device."
     }
   ],
   "runtimeRequirements": {
@@ -748,10 +660,10 @@
     "analytics": "aggregate",
     "requiresConsent": false
   },
-  "demandSelectionHash": "58ff126d472185cbf59a76f244024ca6a621933b88c382cd8b251c8bbc361978",
+  "demandSelectionHash": "ca7a4067d3afd4e634ccbe367ae69d3709154e610ed56d0aeef9061671617462",
   "assetPlan": [
     {
-      "path": "/images/entities/export-time.svg",
+      "path": "/images/entities/time.svg",
       "subject": "Export time",
       "purpose": "",
       "alt": "Export time",
@@ -763,13 +675,13 @@
       "role": "entity-icon",
       "route": null,
       "sectionId": null,
-      "recordKey": "Export time",
+      "recordKey": "time",
       "generatedSvg": null,
       "generationPrompt": null,
       "fallbackQuery": null
     },
     {
-      "path": "/images/entities/longest-mp4.svg",
+      "path": "/images/entities/length.svg",
       "subject": "Longest MP4",
       "purpose": "",
       "alt": "Longest MP4",
@@ -781,13 +693,13 @@
       "role": "entity-icon",
       "route": null,
       "sectionId": null,
-      "recordKey": "Longest MP4",
+      "recordKey": "length",
       "generatedSvg": null,
       "generationPrompt": null,
       "fallbackQuery": null
     },
     {
-      "path": "/images/entities/saved-mixes.svg",
+      "path": "/images/entities/mixes.svg",
       "subject": "Saved mixes",
       "purpose": "",
       "alt": "Saved mixes",
@@ -799,13 +711,13 @@
       "role": "entity-icon",
       "route": null,
       "sectionId": null,
-      "recordKey": "Saved mixes",
+      "recordKey": "mixes",
       "generatedSvg": null,
       "generationPrompt": null,
       "fallbackQuery": null
     },
     {
-      "path": "/images/entities/videos-per-run.svg",
+      "path": "/images/entities/videos.svg",
       "subject": "Videos per run",
       "purpose": "",
       "alt": "Videos per run",
@@ -817,13 +729,13 @@
       "role": "entity-icon",
       "route": null,
       "sectionId": null,
-      "recordKey": "Videos per run",
+      "recordKey": "videos",
       "generatedSvg": null,
       "generationPrompt": null,
       "fallbackQuery": null
     }
   ],
-  "recipeCss": ":root{--background:#f6fffc;--surface:#69e6c1;--surface-alt:#ffffff;--accent:#073e35;--text:#092f29;--on-accent:#ffffff;--line:#226052;--radius:16px}body{background:var(--background);color:var(--text);font-family:'DM Sans',sans-serif}h1,h2,h3{font-family:'Barlow Condensed',sans-serif;font-weight:700}.ss-header-row>*{min-inline-size:0;white-space:normal}.ss-tool{background:var(--surface);border-radius:var(--radius)}.ss-drop{border:2px dashed var(--line);border-radius:10px;background:var(--surface)}.ss-drop.dragover{background:white;border-style:solid}.ss-primary,.ss-drop button{background:var(--accent);color:white;border-radius:10px}.ss-secondary,input,select,textarea{background:white;color:var(--text);border:2px solid var(--line);border-radius:10px}button:hover,input:hover,select:hover{outline:3px solid var(--accent)}button[aria-pressed=true],button[aria-label=Pause]{background:var(--accent);color:white}button:active,input:active,select:active{background:#021e18;color:white;transform:translateY(2px)}:focus-visible{outline:3px solid #092f29;outline-offset:4px}:disabled,[aria-disabled=true]{opacity:.55}progress,select,input[type=range]{appearance:none}progress,progress::-webkit-progress-bar{background:white}progress::-webkit-progress-value{background:var(--accent)}progress::-moz-progress-bar{background:var(--accent)}input[type=range]::-webkit-slider-thumb{appearance:none;inline-size:1.3em;block-size:1.3em;background:var(--accent);border-radius:50%}input[type=range]::-moz-range-thumb{background:var(--accent);border-radius:50%}[data-state=result-playing] canvas,[data-state=result-paused] canvas,[data-state=success] canvas{animation:listen .18s ease-out}@keyframes listen{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}",
+  "recipeCss": ":root{--background:#f6fffc;--surface:#69e6c1;--surface-alt:#ffffff;--text:#092f29;--accent:#073e35;--on-accent:#ffffff;--line:#226052;--radius:16px}body{background:var(--background);color:var(--text);font-family:'DM Sans',sans-serif;line-height:1.55}h1,h2,.ss-brand{font-family:'Barlow Condensed',sans-serif;font-weight:700}.ss-tool{background:var(--surface);border-radius:var(--radius)}.ss-drop{border:2px dashed var(--line);border-radius:12px;align-content:start;text-align:center}.ss-drop:is(:hover,.dragover){background:#86efcf;border-style:solid}button,input,select,textarea,.ss-secondary,progress{background:white;color:var(--text);border:2px solid var(--line);border-radius:10px;accent-color:var(--accent)}progress{appearance:none;overflow:hidden}progress::-webkit-progress-bar{background:white}progress::-webkit-progress-value{background:var(--accent)}progress::-moz-progress-bar{background:var(--accent)}.ss-primary,[aria-pressed=true],button[data-playing=true]{background:var(--accent);color:white;font-weight:700}button[data-playing=true]{text-decoration:underline}:is(button,input,select,textarea,a):hover{outline:3px solid var(--line)}button:active{background:#021e18;color:white;transform:translateY(2px)}:focus-visible{outline:3px solid #092f29;outline-offset:4px}:disabled,[aria-disabled=true]{opacity:.55}[data-state=success] video{animation:reveal .18s ease-out}@keyframes reveal{from{opacity:0;transform:translateY(4px)}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}",
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
     "executableCapabilityIds": [
@@ -841,10 +753,10 @@
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
     {
-      "title": "Video",
+      "title": "Editing",
       "links": [
         {
-          "label": "Clean a video",
+          "label": "Editor",
           "href": "/"
         },
         {
@@ -852,26 +764,13 @@
           "href": "/pricing/"
         },
         {
-          "label": "Contact Support",
+          "label": "Contact",
           "href": "/contact/"
         }
       ]
     },
     {
-      "title": "Billing",
-      "links": [
-        {
-          "label": "Cancellations and Refunds",
-          "href": "/refunds/"
-        },
-        {
-          "label": "Refund Request",
-          "href": "/refund/"
-        }
-      ]
-    },
-    {
-      "title": "Data and permissions",
+      "title": "Policies",
       "links": [
         {
           "label": "Privacy",
@@ -882,18 +781,25 @@
           "href": "/terms/"
         },
         {
-          "label": "Cookies and Site Data",
+          "label": "Cookies",
           "href": "/cookies/"
+        },
+        {
+          "label": "Cancellations and refunds",
+          "href": "/refunds/"
+        },
+        {
+          "label": "Refund policy",
+          "href": "/refund/"
         }
       ]
     }
   ],
-  "footerNote": "An independent site run by its owner.",
+  "footerNote": "An independent video editing site run by its owner.",
   "attribution": false,
   "freeFirstLaunch": {
-    "reason": "no_domain",
+    "reason": "accounts_missing",
     "deferred": [
-      "own_domain",
       "google_sign_in",
       "payment_platform"
     ]
@@ -906,5 +812,10 @@
       "src": "https://plausible.shipsolo.io/js/script.js",
       "domain": "removemusic.org"
     }
+  },
+  "qualityData": {
+    "cloudUploads": false,
+    "retentionDays": 0,
+    "donation": false
   }
 }

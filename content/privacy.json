@@ -1,45 +1,43 @@
 {
-  "title": "Privacy Policy — Remove Background Music From Video",
-  "description": "Privacy Policy for Remove Background Music From Video: data practices, commitments, and how to reach the operator.",
-  "h1": "Privacy Policy",
-  "heroText": "This page states the privacy policy for Remove Background Music From Video. Practices change only after this page is updated.",
+  "title": "Privacy Policy | Remove Background Music From Video",
+  "description": "See what stays in your browser, what a job summary records and how to request access to your account data.",
+  "h1": "Privacy policy",
+  "heroText": "The free editor processes your video in your browser without uploading it. Your browser uses the file and settings only for the job you request, unless you save them.",
   "ctas": [],
   "sections": [
     {
-      "id": "data-categories",
-      "title": "Data Categories",
-      "body": "This site processes the following categories of data: What a visitor gives the tool (files, text, settings) (source: the visitor; purpose: to do the job the visitor asked for; retention: only for the request; not kept after it unless the visitor saves it; processor: the visitor's own browser; legal basis: contract); Account email (source: the visitor, at sign-in; purpose: sign-in, purchases and the receipts and notices that go with them; retention: while the account is open, then deleted on request; processor: the site's sign-in provider; legal basis: contract); Payment details (source: the visitor, at checkout; purpose: to take payment; retention: held by the payment provider, never by this site; processor: the hosted payment provider; legal basis: contract). No personal data beyond what is listed here is collected. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
+      "id": "summary",
+      "title": "Anonymous job summaries",
+      "body": "The site records details such as duration, format and whether processing succeeded. The summary excludes the filename and recording."
     },
     {
-      "id": "processors",
-      "title": "Processors",
-      "body": "Who processes this data: the visitor's own browser handles What a visitor gives the tool (files, text, settings); the site's sign-in provider handles Account email; the hosted payment provider handles Payment details. No other party receives it."
+      "id": "account",
+      "title": "Accounts and payments",
+      "body": "The sign-in provider handles your email for account access, purchases, receipts and notices. The site keeps it while your account is open and deletes it on request after closure.",
+      "items": [
+        {
+          "title": "Checkout",
+          "body": "The hosted payment provider collects and holds payment details to process your purchase. This site never sees or stores your card details."
+        },
+        {
+          "title": "Legal basis",
+          "body": "The basis for processing your inputs, account email and payment details is performing the service you request under your contract with the site."
+        }
+      ]
     },
     {
-      "id": "retention",
-      "title": "Retention",
-      "body": "How long each kind of data is kept: What a visitor gives the tool (files, text, settings): only for the request; not kept after it unless the visitor saves it; Account email: while the account is open, then deleted on request; Payment details: held by the payment provider, never by this site. When that period ends, the data is deleted."
+      "id": "rights",
+      "title": "Messages and data requests",
+      "body": "The site keeps form messages for the owner to read. [Contact support](/contact/) to ask what records relate to you or request correction or deletion."
     },
     {
-      "id": "rights-contact",
-      "title": "Rights/Contact",
-      "body": "You may ask what data relates to you, request corrections, or request deletion. Use the contact options available on this site; the operator responds within a reasonable time."
-    },
-    {
-      "id": "non-affiliation",
-      "title": "Non-Affiliation",
-      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
-    },
-    {
-      "id": "your-files",
-      "title": "Your Files",
-      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
+      "id": "counts",
+      "title": "Site activity",
+      "body": "The [cookie policy](/cookies/) explains how the site counts page views and clicks and which browser signals exclude your visits."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "Privacy Policy",
-    "dateModified": "2026-12-27"
+    "@type": "WebPage"
   }
 }

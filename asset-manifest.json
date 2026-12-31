@@ -1,9 +1,9 @@
 {
   "available": [
-    "/images/entities/export-time.svg",
-    "/images/entities/longest-mp4.svg",
-    "/images/entities/saved-mixes.svg",
-    "/images/entities/videos-per-run.svg"
+    "/images/entities/time.svg",
+    "/images/entities/length.svg",
+    "/images/entities/mixes.svg",
+    "/images/entities/videos.svg"
   ],
   "missing": []
 }

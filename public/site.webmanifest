@@ -1,7 +1,7 @@
 {
   "name": "Remove Background Music From Video",
   "short_name": "Remove Background Music ",
-  "description": "Keep dialogue audible, compare the same scene and save a synced MP4 without a watermark.",
+  "description": "Reduce background music in an MP4, compare the dialogue with the original and export a revised video on your device.",
   "start_url": "/",
   "display": "browser",
   "background_color": "#f6fffc",

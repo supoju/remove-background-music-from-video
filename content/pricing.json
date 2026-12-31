@@ -1,13 +1,53 @@
 {
   "title": "Remove Background Music From Video | Video Music Remover Pricing",
-  "description": "Video music remover pricing for short clips, full interviews and events. Compare one-time and recurring plans by export length, saved mixes and batch size.",
+  "description": "Compare video music remover pricing for interviews, weekly episodes and events by export length, saved mixes and billing period.",
   "h1": "Video Music Remover Pricing",
-  "heroText": "Compare video music remover pricing for a single interview, a weekly series or full-length events.",
+  "heroText": "Compare video music remover pricing for a single interview, a weekly series or full-length events. Paid plans are not available right now.",
   "ctas": [
     {
       "label": "Try a clip free",
       "href": "/",
-      "primary": false
+      "primary": true
+    },
+    {
+      "label": "Buy Project",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "project",
+      "provider": "stripe"
+    },
+    {
+      "label": "Choose Creator monthly",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "creator",
+      "provider": "stripe"
+    },
+    {
+      "label": "Choose Creator yearly",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "creator-year",
+      "provider": "stripe"
+    },
+    {
+      "label": "Choose Pro monthly",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "pro",
+      "provider": "stripe"
+    },
+    {
+      "label": "Choose Pro yearly",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "pro-year",
+      "provider": "stripe"
     }
   ],
   "sections": [
@@ -26,7 +66,7 @@
         },
         {
           "title": "Creator",
-          "body": "$6.99 first month for new customers, then $9.99/month · Recommended for weekly episodes. 120 minutes per month, up to 30 minutes per MP4. Save one mix locally."
+          "body": "$6.99 for the first month for new customers only, then $9.99/month. Once per customer. Recommended for weekly episodes. 120 minutes per month, up to 30 minutes per MP4. Save one mix locally."
         },
         {
           "title": "Creator",
@@ -63,7 +103,14 @@
               "20 min once",
               "120 min/month",
               "600 min/month"
-            ]
+            ],
+            "status": "working",
+            "recordKey": "time",
+            "evidenceRefs": [
+              "ev_155"
+            ],
+            "observedAt": "2026-12-31",
+            "sourceUrl": "https://removemusic.org/pricing/"
           },
           {
             "cells": [
@@ -72,7 +119,14 @@
               "20 min",
               "30 min",
               "60 min"
-            ]
+            ],
+            "status": "working",
+            "recordKey": "length",
+            "evidenceRefs": [
+              "ev_155"
+            ],
+            "observedAt": "2026-12-31",
+            "sourceUrl": "https://removemusic.org/pricing/"
           },
           {
             "cells": [
@@ -81,7 +135,14 @@
               "None",
               "1",
               "5"
-            ]
+            ],
+            "status": "working",
+            "recordKey": "mixes",
+            "evidenceRefs": [
+              "ev_155"
+            ],
+            "observedAt": "2026-12-31",
+            "sourceUrl": "https://removemusic.org/pricing/"
           },
           {
             "cells": [
@@ -90,15 +151,23 @@
               "1",
               "1",
               "5"
-            ]
+            ],
+            "status": "working",
+            "recordKey": "videos",
+            "evidenceRefs": [
+              "ev_155"
+            ],
+            "observedAt": "2026-12-31",
+            "sourceUrl": "https://removemusic.org/pricing/"
           }
-        ]
+        ],
+        "lastCheckedAt": "2026-12-31"
       }
     },
     {
       "id": "faq",
       "title": "Billing questions",
-      "body": "Changing devices? Sign in with the account you used at checkout to recover your paid balance. Your video stays on the original device."
+      "body": "Sign in with the account you used at checkout to recover your paid balance on another device. Your video stays on the original device."
     },
     {
       "id": "trust",
@@ -134,13 +203,13 @@
             "@type": "ListItem",
             "position": 1,
             "name": "Remove Background Music From Video",
-            "item": "https://site.example/"
+            "item": "https://removemusic.org/"
           },
           {
             "@type": "ListItem",
             "position": 2,
             "name": "Pricing",
-            "item": "https://site.example/pricing/"
+            "item": "https://removemusic.org/pricing/"
           }
         ]
       },

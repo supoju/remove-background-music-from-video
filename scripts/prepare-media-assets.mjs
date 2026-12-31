@@ -160,6 +160,9 @@ export async function prepareMediaAssets(project = process.cwd(), fetcher = fetc
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  const { default: sharp } = await import('sharp');
+  const overlap = `<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 220'><path fill='#69e6c1' d='M0 110Q200 -80 550 100T800 70V190Q650 240 410 130T0 180Z'/><path fill='none' stroke='#073e35' stroke-width='26' d='M0 155Q160 210 360 118T800 150'/></svg>`;
+  await sharp(Buffer.from(overlap)).png().toFile(join(here, '../public/images/overlap.png'));
   const result = await prepareMediaAssets();
   console.log(result.prepared ? `Media runtime prepared: ${result.resources.length} pinned assets` : 'Media runtime skipped: no media-transcription imports');
 }
