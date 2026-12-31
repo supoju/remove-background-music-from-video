@@ -797,6 +797,11 @@
   ],
   "footerNote": "An independent video editing site run by its owner.",
   "attribution": false,
+  "qualityData": {
+    "cloudUploads": false,
+    "retentionDays": 0,
+    "donation": false
+  },
   "freeFirstLaunch": {
     "reason": "accounts_missing",
     "deferred": [
@@ -812,10 +817,5 @@
       "src": "https://plausible.shipsolo.io/js/script.js",
       "domain": "removemusic.org"
     }
-  },
-  "qualityData": {
-    "cloudUploads": false,
-    "retentionDays": 0,
-    "donation": false
   }
 }
