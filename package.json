@@ -17,6 +17,8 @@
   },
   "dependencies": {
     "@audio/neural-separate": "^0.7.1",
+    "@fontsource/barlow-condensed": "^6.0.2",
+    "@fontsource/dm-sans": "^6.0.2",
     "@mediabunny/aac-encoder": "^1.66.8",
     "@opennextjs/cloudflare": "1.20.16",
     "esbuild": "^0.28.2",

@@ -18,7 +18,7 @@ function Wave({audio}:{audio:AudioBuffer}){
  },[audio])
  return <svg aria-hidden="true" width="100%" height="62" viewBox="0 0 900 94" preserveAspectRatio="none"><path stroke="currentColor" strokeWidth="3" d={path}/></svg>
 }
-export default function Monitor({processing,t,url,video,result,levels,duration,onError}:{processing:boolean,t:UiStrings,url:string,video:RefObject<HTMLVideoElement|null>,result?:Result,levels:number[],duration:number,onError:()=>void}){
+export default function Monitor({onAdjust,processing,t,url,video,result,levels,duration,onError}:{onAdjust:()=>void,processing:boolean,t:UiStrings,url:string,video:RefObject<HTMLVideoElement|null>,result?:Result,levels:number[],duration:number,onError:()=>void}){
  const [choice,setChoice]=useState<number>(),[playing,setPlaying]=useState(false),[time,setTime]=useState(0)
  const ctx=useRef<AudioContext|null>(null),source=useRef<AudioBufferSourceNode|null>(null)
  const mode=result?(choice??1):processing && choice===1?1:0
@@ -57,6 +57,6 @@ export default function Monitor({processing,t,url,video,result,levels,duration,o
  await resume();if(!mode)select(0);await v.play()}catch{onError()}}
  return <div className="monitor"><video src={url} playsInline preload="auto" ref={video} onPlaying={()=>{setPlaying(true);sync()}} onPause={()=>{setPlaying(false);stop()}} onSeeking={stop} onSeeked={sync} onWaiting={stop} onTimeUpdate={e=>{const v=e.currentTarget;setTime(v.currentTime);if(v.currentTime>=end)v.pause()}}/>
  <div className="transport"><button disabled={pending} onClick={toggle}>{playing?t.pause:t.play}</button><input type="range" aria-label={t.position} min={start} max={end} step="0.01" value={time} onChange={e=>{setTime(+e.target.value);video.current!.currentTime=+e.target.value}}/><output>{stamp(time)} / {stamp(end)}</output></div>
- <div className="listen" data-state={audio?'result':undefined}>{audio&&<Wave audio={audio}/>}<div className="ss-cluster">{(audio?[t.original,t.adjusted,t.removed]:processing?[t.original,t.adjusted]:[t.original]).map((title,i)=><button key={title} data-mix={["original","adjusted","removed"][i]} aria-pressed={mode===i} onClick={()=>select(i)}>{title}</button>)}</div>{pending&&<p role="status">{t.adjustedPending}</p>}</div>
+ <div className="listen" data-state={audio?'result':undefined}>{audio&&<Wave audio={audio}/>}<div className="ss-cluster">{(audio?[t.original,t.adjusted,t.removed]:[t.original,t.adjusted]).map((title,i)=><button key={title} data-mix={["original","adjusted","removed"][i]} aria-pressed={mode===i} onClick={()=>{if(i===1&&!result&&!processing){video.current?.pause();setChoice(1);onAdjust()}else select(i)}}>{title}</button>)}</div>{pending&&<p role="status">{t.adjustedPending}</p>}</div>
  </div>
 }

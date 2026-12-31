@@ -1,1 +1,18 @@
-{}
+{
+  "/images/overlap.png": {
+    "width": 800,
+    "height": 220,
+    "variants": [
+      {
+        "src": "/images/derived/overlap.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/overlap.w480.webp",
+        "width": 480,
+        "format": "webp"
+      }
+    ]
+  }
+}
