@@ -1,6 +1,6 @@
 import {decode,rate} from './movie'
 export type Result={parts:Float32Array[],original:Float32Array,offset:number}
-export async function separate(file:File,start:number,end:number,signal:AbortSignal,update:(stage:'reading'|'loading'|'splitting',pct:number)=>void):Promise<Result>{
+export async function separate(file:Blob,start:number,end:number,signal:AbortSignal,update:(stage:'reading'|'loading'|'splitting',pct:number)=>void):Promise<Result>{
  update('reading',1)
  const data=await decode(file)
  signal.throwIfAborted()

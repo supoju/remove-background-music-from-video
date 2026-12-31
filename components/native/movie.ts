@@ -1,7 +1,7 @@
 import {Input, BlobSource, MP4, Output, BufferTarget, Mp4OutputFormat, EncodedVideoPacketSource, EncodedPacketSink, AudioBufferSource} from 'mediabunny'
 export const rate = 44100
-function open(file:File){return new Input({source:new BlobSource(file),formats:[MP4]})}
-export async function inspect(file:File){
+function open(file:Blob){return new Input({source:new BlobSource(file),formats:[MP4]})}
+export async function inspect(file:Blob){
  const input=open(file)
  try{
  const video=await input.getPrimaryVideoTrack(), audio=await input.getPrimaryAudioTrack()
@@ -12,7 +12,7 @@ export async function inspect(file:File){
  return duration
  }finally{input.dispose()}
 }
-export async function decode(file:File){
+export async function decode(file:Blob){
  const context=new OfflineAudioContext(1,1,rate)
  const buffer=await context.decodeAudioData(await file.arrayBuffer())
  const data=new Float32Array(buffer.length)
@@ -41,7 +41,7 @@ async function bounded<T>(work:Promise<T>,ms:number,reason:string){
   })])
  }finally{clearTimeout(timer)}
 }
-export async function encode(file:File,mixed:AudioBuffer,progress:(fraction:number)=>void){
+export async function encode(file:Blob,mixed:AudioBuffer,progress:(fraction:number)=>void){
  if(!local){
   try{
    const config={codec:'mp4a.40.2',sampleRate:rate,numberOfChannels:1,bitrate:128000}
@@ -64,7 +64,7 @@ export async function encode(file:File,mixed:AudioBuffer,progress:(fraction:numb
   throw e
  }
 }
-async function mux(file:File,mixed:AudioBuffer,progress:(fraction:number)=>void,idleMs:number){
+async function mux(file:Blob,mixed:AudioBuffer,progress:(fraction:number)=>void,idleMs:number){
  const input=open(file)
  const target=new BufferTarget(), output=new Output({format:new Mp4OutputFormat(),target})
  let active=true, audioPackets=0, lastActivity=Date.now()
