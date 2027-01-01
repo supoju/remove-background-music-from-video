@@ -21,6 +21,7 @@ _(none yet)_
 _(none yet)_
 
 ## Lessons
+- 2026-12-31 · 390×844 首页需延迟 Barlow Condensed 加载检查标题、品牌与上传区；保留按字宽匹配的粗体回退。 — why: 普通冷启动三次 CLS 均为 0，但延迟字体复现标题三行变两行、CLS 0.070858；匹配后上传区稳定在 y191.56。 (from run_b3dcfd97-9e6)
 - 2026-12-31 · 窄屏上传区内选片操作靠上排列，不能随高框垂直居中。 — why: 390×844设计稿中按钮从461像素才开始，落在屏幕下半部。 (from run_56db00f5-357-design)
 - 2026-12-29 · Keep ONNX worker glue as an explicitly addressed .js module and test a cold static MP4 run through Adjusted mix and download. — why: Original alone does not prove inference succeeded; static runtime loading failed before the module path fix. (from run_027eabe7-9d4)
 - 2026-12-27 · QA dialogue/clip supplies playable video; keep verified MRX parts in static build output. — why: The two-second clip reached export after replacing the runtime model proxy with same-origin static assets. (from run_73423502-dc5)
